@@ -1,0 +1,18 @@
+﻿using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using TMPro;
+public class UI_passoword_manager : MonoBehaviour
+{
+    public GameObject txt_resultado;
+    public TextMeshProUGUI txtresultadocontratexto;
+    public TMP_InputField input_password;
+    void Start()
+    {
+        txt_resultado.SetActive(false);
+    }
+     public void validar(){
+          txt_resultado.SetActive(true);
+          txtresultadocontratexto.text = input_password.text;
+    }
+}
